@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "c4-diagrams",
+  "owner": "datum-cloud",
+  "repo": "claude-code-plugins",
+  "path": "plugins/datum-platform/skills/c4-diagrams",
+  "branch": "main",
+  "sha": "1257dda7d401ed87bad685da6003cc2ed3ac6f90",
+  "source": "manual"
+}
