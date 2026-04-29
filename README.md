@@ -1,6 +1,6 @@
 # AI Toolbox pour Architectes
 
-Ce depot regroupe des artefacts ArcKit pour accelerer le travail des architectes: prompts, agents specialises et skills reutilisables.
+Ce depot regroupe des artefacts ArcKit et autres outils pour accelerer le travail des architectes: prompts, agents specialises et skills reutilisables.
 
 ## Vue d'ensemble
 
